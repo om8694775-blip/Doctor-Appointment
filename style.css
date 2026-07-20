@@ -1,33 +1,56 @@
 body{
-    background-color:#22313f;
+    background-color:#f3f4f5;
     color:white;
     margin:20px;
 }
 
 h1{
-    color:goldenrod;
-}
+    color:black;
+    text-align:center;
+margin-bottom:15px;
+padding-bottom: 20px;
 
-.row{
+}
+.line{
+    color:red;
+    width: 300px;
+    height: 10px;
+}
+.container{
     display:flex;
+    flex-wrap:wrap;
     justify-content:space-between;
-    margin-bottom:20px;
-}
+    margin-top:20px;
+    width: 900px;
+    
 
-.place{
-    display:flex;
-    align-items:center;
-    width:48%;
-    background-color:#5b73a3;
 }
-
-.place p{
-    width:50%;
-    padding:10px;
-    font-size:14px;
+.image{
+    width: 270px;
+    height: 180px;
+    border-radius:10px;
 }
-
-.place img{
-    width:50%;
-    height:220px;
+label{
+    display:block;
+    margin-top :10px;
+   color:black;
+}
+input,textarea{
+    width: 100%;
+    padding: 10px;
+    border-radius:5px;
+    border:1px solid #ccc;
+    margin-top:5px;
+}
+input[type="submit"]{
+    background-color: #4CAF50;
+    color:white;
+    border:none;
+    cursor:pointer;
+    margin-top:10px;
+}
+p{
+    color:black;
+    text-align:center;
+    margin-top:20px;
 }
